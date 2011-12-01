@@ -28,3 +28,5 @@ the result of these examples is that you get a shared session secret (session ke
 [RFC2945](http://www.ietf.org/rfc/rfc2945.txt)
 
 [RFC5054](http://www.ietf.org/rfc/rfc5054.txt)
+
+[English Wikipedia Article - SRP](http://en.wikipedia.org/wiki/Secure_remote_password_protocol)
