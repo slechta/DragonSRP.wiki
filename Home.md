@@ -16,6 +16,8 @@ examples are in the **/app** folder (no special configuration needed)
 
 **client_test** - client
 
+the result of these examples is that you get a shared session secret (session key)
+
 # References
 [Secure Remote Protocol](http://srp.stanford.edu) 
 
