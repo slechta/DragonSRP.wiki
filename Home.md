@@ -15,3 +15,14 @@ examples are in the **/app** folder (no special configuration needed)
 **server_test** - server
 
 **client_test** - client
+
+# References
+[Secure Remote Protocol](http://srp.stanford.edu) 
+
+[SRP documentation](http://srp.stanford.edu/doc.html) - **very good**
+
+[Javascript onlnie demo](http://srp.stanford.edu/demo/demo.html) - usually works in firefox only
+
+[RFC2945](http://www.ietf.org/rfc/rfc2945.txt)
+
+[RFC5054](http://www.ietf.org/rfc/rfc5054.txt)
