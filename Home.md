@@ -1,5 +1,17 @@
-DragonSRP is a C++ implementation of the Stanford [Secure Remote Protocol](http://srp.stanford.edu) (version 6a) SRP.
+**DragonSRP** is a C++ implementation of the Stanford [Secure Remote Protocol](http://srp.stanford.edu) (version 6a) SRP. DragonSRP is a **reusable library** which is especialy designed to be easily used without sacrificing security.
 
 DragonSRP is modular - there are interfaces for providing hashfunction, mathematical functions, user lookup and random number generation. Currently a fully working implementation of this interfaces is provided using basic OpenSSL library functions.
 
-If you dont linke OpenSSL you can easily write your own imlementation (class) of MathInterface, HashInterface and RandomInterface.
+If you dont linke OpenSSL you can easily write your own imlementation (class) of **MathInterface**, **HashInterface** and **RandomInterface**.
+
+# Compilation
+just run **make** (you need **libopenssl-dev** libraries!)
+
+# Examples
+examples are in the **/app** folder (no special configuration needed)
+
+**create_user** - you first run this; program does this {username; password}->{username; salt; verificator}
+
+**server_test** - server
+
+**client_test** - client
