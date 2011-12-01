@@ -1,4 +1,4 @@
-**DragonSRP** is a C++ implementation of the Stanford [Secure Remote Protocol](http://srp.stanford.edu) (version 6a) SRP. DragonSRP is a **reusable library** which is especialy designed to be easily used without sacrificing security.
+**DragonSRP** is a C++ implementation of the Stanford [Secure Remote Password protocol](http://srp.stanford.edu) (version 6a) SRP. DragonSRP is a **reusable library** which is especialy designed to be easily used without sacrificing security.
 
 DragonSRP is modular - there are interfaces for providing hashfunction, mathematical functions, user lookup and random number generation. Currently a fully working implementation of this interfaces is provided using basic OpenSSL library functions.
 
@@ -19,7 +19,7 @@ examples are in the **/app** folder (no special configuration needed)
 the result of these examples is that you get a shared session secret (session key)
 
 # References
-[Secure Remote Protocol](http://srp.stanford.edu) 
+[Secure Remote Password protocol](http://srp.stanford.edu) 
 
 [SRP documentation](http://srp.stanford.edu/doc.html) - **very good**
 
