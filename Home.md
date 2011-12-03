@@ -18,6 +18,8 @@ examples are in the **/app** folder (no special configuration needed)
 
 **client_test** - client
 
+**rfc_test** - test library against RFC5054 Appendix B vectors (you need to use **Makefile.test** to build this)
+
 the result of these examples is that you get a shared session secret (session key)
 
 # References
