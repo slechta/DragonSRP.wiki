@@ -5,7 +5,9 @@ DragonSRP is modular - there are interfaces for providing hashfunction, mathemat
 If you dont linke OpenSSL you can easily write your own imlementation (class) of **MathInterface**, **HashInterface** and **RandomInterface**.
 
 # Compilation
-just run **make** (you need **libopenssl-dev** libraries!)
+just run `make` (you need **libopenssl-dev** libraries!)
+
+if you want to buil **rfc_test** app then `make -f Makefile.test clean` and `make -f Makefile.test`
 
 # Examples
 examples are in the **/app** folder (no special configuration needed)
