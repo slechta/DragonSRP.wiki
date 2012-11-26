@@ -7,8 +7,6 @@ If you dont linke OpenSSL you can easily write your own imlementation (class) of
 # Compilation
 just run `make` (you need **libopenssl-dev** libraries!)
 
-if you want to build **rfc_test** app then `make -f Makefile.test clean` and `make -f Makefile.test`
-
 # Examples
 examples are in the **/app** folder (no special configuration needed)
 
